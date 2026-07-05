@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Di Champion FC | Prediction Hub</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+    padding-right: 340px;
+}
+
+
+/* NAV */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#111;
+border-bottom:2px solid gold;
+position:sticky;
+top:0;
+}
+
+.logo{color:gold;font-size:22px;font-weight:bold}
+
+.slipCount{
+background:red;
+padding:5px 10px;
+border-radius:20px;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:40px 20px;
+}
+
+.hero h1{color:gold;font-size:34px}
+
+/* MARKETS */
+.section{
+width:92%;
+margin:25px auto;
+}
+
+.section h2{
+color:gold;
+margin-bottom:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:12px;
+}
+
+.odd{
+background:#181818;
+padding:15px;
+border-radius:10px;
+border:2px solid #333;
+cursor:pointer;
+transition:.3s;
+}
+
+.odd span{
+display:block;
+margin-top:8px;
+color:gold;
+font-size:20px;
+}
+
+.odd.selected{
+background:#0f6a2a;
+border-color:#00ff66;
+}
+
+/* BET SLIP */
+.betslip{
+position:fixed;
+right:0;
+top:0;
+width:320px;
+height:100vh;
+background:#111;
+border-left:2px solid gold;
+padding:15px;
+overflow-y:auto;
+}
+
+.item{
+background:#1b1b1b;
+padding:10px;
+border-radius:8px;
+margin:8px 0;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:#1b1b1b;
+border:none;
+color:white;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:10px;
+background:gold;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FEED */
+.feed{
+width:92%;
+margin:50px auto;
+}
+
+.card{
+background:#161616;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+border-left:3px solid gold;
+}
+
+.small{
+color:#aaa;
+font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">⚽ Di Champion FC Prediction Hub</div>
+<div class="slipCount">🧾 Slip (<span id="count">0</span>)</div>
+</div>
+
+<div class="hero">
+<h1>Match Prediction Platform</h1>
+<p>Di Champion FC vs Ekuku Ballers</p>
+</div>
+
+<!-- MATCH WINNER -->
+<div class="section">
+<h2>🏆 Match Winner</h2>
+
+<div class="grid">
+
+<div class="odd" data-name="Home Win (Di Champion)" data-odd="1.60">Home Win <span>1.60</span></div>
+
+<div class="odd" data-name="Draw" data-odd="3.90">Draw <span>3.90</span></div>
+
+<div class="odd" data-name="Away Win (Ekuku)" data-odd="5.80">Away Win <span>5.80</span></div>
+
+<div class="odd" data-name="Double Chance 1X" data-odd="1.20">1X <span>1.20</span></div>
+
+<div class="odd" data-name="Double Chance X2" data-odd="2.10">X2 <span>2.10</span></div>
+
+<div class="odd" data-name="Double Chance 12" data-odd="1.35">12 <span>1.35</span></div>
+
+<div class="odd" data-name="Draw No Bet Home" data-odd="1.40">DNB Home <span>1.40</span></div>
+
+<div class="odd" data-name="Draw No Bet Away" data-odd="3.20">DNB Away <span>3.20</span></div>
+
+</div>
+</div>
+</div>
+
+<!-- GOALS -->
+
+
+<div class="section">
+<h2>⚽ Goals Markets</h2>
+
+<div class="grid">
+
+<div class="odd" data-name="Over 0.5 Goals" data-odd="1.08">Over 0.5 <span>1.08</span></div>
+
+<div class="odd" data-name="Over 1.5 Goals" data-odd="1.35">Over 1.5 <span>1.35</span></div>
+
+<div class="odd" data-name="Over 2.5 Goals" data-odd="1.82">Over 2.5 <span>1.82</span></div>
+
+<div class="odd" data-name="Over 3.5 Goals" data-odd="2.60">Over 3.5 <span>2.60</span></div>
+
+<div class="odd" data-name="Under 2.5 Goals" data-odd="2.00">Under 2.5 <span>2.00</span></div>
+
+</div>
+</div> 
+
+</div>
+</div>
+
+<!-- PLAYER -->
+<div class="section">
+<h2>👟 Player Markets</h2>
+<div class="grid">
+<div class="odd" data-name="Goodness Anytime Scorer" data-odd="1.95">Goodness Anytime <span>1.95</span></div>
+<div class="odd" data-name="Courage Anytime Scorer" data-odd="2.75">Courage Anytime <span>2.75</span></div>
+<div class="odd" data-name="Coach Pascal Anytime Scorer" data-odd="4.80">Pascal Anytime <span>4.80</span></div>
+
+<div class="odd" data-name="Goodness First Goal" data-odd="5.50">Goodness First <span>5.50</span></div>
+<div class="odd" data-name="Courage First Goal" data-odd="7.20">Courage First <span>7.20</span></div>
+
+<div class="odd" data-name="Player to Score 2+ Goals Goodness" data-odd="6.00">Goodness 2+ <span>6.00</span></div>
+<div class="odd" data-name="Player Hat-trick Courage" data-odd="12.00">Courage Hat-trick <span>12.00</span></div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>👟 Correct Score</h2>
+<div class="grid">
+<div class="odd" data-name="Correct Score 1-0" data-odd="6.50">1-0 <span>6.50</span></div>
+<div class="odd" data-name="Correct Score 2-0" data-odd="7.00">2-0 <span>7.00</span></div>
+<div class="odd" data-name="Correct Score 2-1" data-odd="8.50">2-1 <span>8.50</span></div>
+<div class="odd" data-name="Correct Score 3-0" data-odd="10.00">3-0 <span>10.00</span></div>
+<div class="odd" data-name="Correct Score 3-1" data-odd="12.00">3-1 <span>12.00</span></div>
+
+<div class="odd" data-name="Correct Score 0-0" data-odd="9.00">0-0 <span>9.00</span></div>
+<div class="odd" data-name="Correct Score 1-1" data-odd="6.80">1-1 <span>6.80</span></div>
+<div class="odd" data-name="Correct Score 2-2" data-odd="15.00">2-2 <span>15.00</span></div>
+</div>
+</div>
+
+<div class="section">
+<h2>👟 Stats </h2>
+<div class="grid">
+
+<div class="odd" data-name="Over 6.5 Corners" data-odd="1.70">Corners O6.5 <span>1.70</span></div>
+<div class="odd" data-name="Over 8.5 Corners" data-odd="2.20">Corners O8.5 <span>2.20</span></div>
+
+<div class="odd" data-name="Over 2.5 Cards" data-odd="1.85">Cards O2.5 <span>1.85</span></div>
+<div class="odd" data-name="Red Card Yes" data-odd="4.50">Red Card Yes <span>4.50</span></div>
+<div class="odd" data-name="Red Card No" data-odd="1.25">Red Card No <span>1.25</span></div>
+</div>
+</div>
+
+<!-- BET SLIP -->
+<div class="betslip">
+
+<h2>🧾 My Bet Slip</h2>
+
+<div id="slip">No selections yet</div>
+
+<h3>Stake (₦)</h3>
+<input id="stake" type="number" placeholder="Enter amount">
+
+<h3>Nickname</h3>
+<input id="name" placeholder="Your name">
+
+<h3>Combined Odds</h3>
+<h2 id="odds">1.00</h2>
+
+<h3>Potential Return</h3>
+<h2 id="return">₦0</h2>
+
+<button onclick="submit()">SUBMIT PREDICTION</button>
+
+</div>
+
+<!-- FEED -->
+<div class="feed">
+<h2>📡 Latest Predictions Feed</h2>
+<div id="feed"></div>
+</div>
+
+<script>
+
+let selections = [];
+
+document.querySelectorAll(".odd").forEach(btn=>{
+btn.onclick = ()=>{
+
+let name = btn.dataset.name;
+let odd = parseFloat(btn.dataset.odd);
+
+if(btn.classList.contains("selected")){
+btn.classList.remove("selected");
+selections = selections.filter(x=>x.name!==name);
+}else{
+btn.classList.add("selected");
+selections.push({name,odd});
+}
+
+updateSlip();
+}
+});
+
+function updateSlip(){
+
+let slip = document.getElementById("slip");
+let odds = 1;
+
+slip.innerHTML = "";
+
+if(selections.length===0){
+slip.innerHTML="No selections yet";
+document.getElementById("count").innerText=0;
+document.getElementById("odds").innerText="1.00";
+document.getElementById("return").innerText="₦0";
+return;
+}
+
+selections.forEach(s=>{
+odds *= s.odd;
+slip.innerHTML += `<div class="item">${s.name} @ ${s.odd}</div>`;
+});
+
+document.getElementById("count").innerText = selections.length;
+document.getElementById("odds").innerText = odds.toFixed(2);
+
+let stake = parseFloat(document.getElementById("stake").value)||0;
+document.getElementById("return").innerText = "₦" + (stake*odds).toFixed(0);
+}
+
+document.getElementById("stake").oninput = updateSlip;
+
+function submit(){
+
+let name = document.getElementById("name").value;
+let stake = document.getElementById("stake").value;
+
+if(!name || !stake || selections.length===0){
+alert("Fill all fields + select predictions");
+return;
+}
+
+let odds = parseFloat(document.getElementById("odds").innerText);
+let potential = parseFloat(stake)*odds;
+
+let card = `
+<div class="card">
+<b>${name}</b><br>
+Stake ₦${stake} <br>
+Selections: ${selections.map(s=>s.name).join(", ")} <br>
+<b>Odds:</b> ${odds.toFixed(2)} <br>
+<b>Return:</b> ₦${potential.toFixed(0)} <br>
+<div class="small">Just now</div>
+</div>
+`;
+
+document.getElementById("feed").innerHTML = card + document.getElementById("feed").innerHTML;
+
+alert("Prediction Submitted!");
+
+selections = [];
+document.querySelectorAll(".odd").forEach(x=>x.classList.remove("selected"));
+
+updateSlip();
+}
+
+</script>
+
+</body>
+</html>
